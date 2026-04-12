@@ -1,0 +1,56 @@
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  padding: 5rem 0;
+}
+
+.container .content-main {
+  width: 60%;
+  padding: 2rem;
+  /* background: red; */
+  border: 1px solid #000;
+  box-shadow: 15px 15px #000;
+}
+
+.container .content-main table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.container .content-main table th {
+  background: #00ffc8;
+  padding: 0.4rem;
+}
+
+.container .content-main table td {
+  padding: 0.4rem;
+}
+
+select {
+  width: 100%;
+  padding: 0.5rem 1rem;
+}
+
+#input-nilai {
+  display: inline-block;
+}
+
+#input-nilai .grid-input {
+  display: grid;
+  width: 100%;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+#input-nilai .input-con {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 0.6rem;
+}
+
+input[type="number"] {
+  width: 100%;
+  padding: 0.5rem 1rem;
+}

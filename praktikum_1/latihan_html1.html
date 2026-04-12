@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Latihan HTML 1</title>
+    <style>
+      body {
+        animation: jedagjedug 3s infinite;
+      }
+
+      @keyframes jedagjedug {
+        0% {
+          background-color: rgb(107, 8, 8);
+        }
+        10% {
+          background-color: blue;
+        }
+        20% {
+          background-color: yellow;
+        }
+        30% {
+          background-color: green;
+        }
+        40% {
+          background-color: gray;
+        }
+        50% {
+          background-color: paleturquoise;
+        }
+        60% {
+          background-color: aqua;
+        }
+        70% {
+          background-color: brown;
+        }
+        80% {
+          background-color: violet;
+        }
+        90% {
+          background-color: teal;
+        }
+        100% {
+          background-color: olive;
+        }
+      }
+
+      .box1 {
+        transition: 5s all;
+        animation: muter 10s linear infinite;
+      }
+
+      .box1:hover {
+        transition: 5s all;
+        transform: skew(120deg);
+        rotate: 260deg;
+      }
+
+      @keyframes muter {
+        0% {
+          rotate: 0deg;
+        }
+
+        50% {
+          scale: 2.4;
+          background-color: blue;
+        }
+
+        100% {
+          rotate: 360deg;
+        }
+      }
+
+      .box2 {
+        transition: 5s all;
+        animation: muter 3s linear infinite;
+      }
+
+      .box2:hover {
+        transition: 5s all;
+        transform: skew(120deg);
+        rotate: 260deg;
+      }
+
+      @keyframes muter {
+        0% {
+          rotate: 0deg;
+        }
+
+        50% {
+          scale: 2.4;
+          background-color: purple;
+        }
+
+        100% {
+          rotate: 360deg;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <p>Selamat Belajar HTML</p>
+    <p>
+      Hello HTML <br />
+      Welcome to <strong>first</strong> HTML page
+    </p>
+
+    <a href="latihan.html">Pencet Dong</a>
+
+    <br />
+    <h1>HyperText Markup Languagae</h1>
+    <h2>
+      HyperText
+      <font color="#000ff" size="40" face="Arial">Markup</font> Languagae
+    </h2>
+    <h3>HyperText Markup Languagae</h3>
+    <h4>HyperText Markup Languagae</h4>
+    <h5>HyperText Markup Languagae</h5>
+    <h6>HyperText Markup Languagae</h6>
+
+    <h1>
+      <marquee behavior="" scrollamount="50" direction="">
+        Informatika - Pemrograman Web
+      </marquee>
+    </h1>
+    <br />
+
+    <div
+      style="
+        display: flex;
+        justify-content: space-between;
+        align-items: right;
+        margin: 0 20%;
+      "
+    >
+      <div
+        class="box1"
+        style="width: 200px; height: 200px; background-color: red"
+      ></div>
+      <div
+        class="box2"
+        style="width: 200px; height: 200px; background-color: green"
+      ></div>
+    </div>
+
+    <p>
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Quia quaerat
+      reprehenderit <mark> a praesentium eius animi</mark> enim non ipsum cum
+      asperiores?
+    </p>
+    <b>Ini tulisan bold</b> <br />
+    <i>Ini tulisan italic</i> <br />
+    <u>Ini tulisan underline atau garis bawah</u> <br />
+    <em>Testing HTML</em>
+    <p>3<sup>2</sup> = 9</p>
+    <p>H<sub>2</sub>0 : Air</p>
+    <hr />
+
+    <a href="https://pbs.twimg.com/media/EUCkxKvUcAIJsWA.jpg"
+      >Jangan dipencet</a
+    >
+
+    <ul>
+      <li>Lorem ipsum dolor sit amet.</li>
+      <li>Lorem ipsum dolor sit amet.</li>
+      <li>Lorem ipsum dolor sit amet.</li>
+    </ul>
+
+    <ol>
+      <li>Lorem ipsum dolor sit amet.</li>
+      <li>Lorem ipsum dolor sit amet.</li>
+      <li>Lorem ipsum dolor sit amet.</li>
+    </ol>
+
+    <table border="1">
+      <tr>
+        <th>No</th>
+        <th>Nama</th>
+        <th>Prodi</th>
+        <th>Alamat</th>
+      </tr>
+      <tr>
+        <td>1</td>
+        <td>Edward Ries</td>
+        <td>Kedokteran</td>
+        <td>Jakarta</td>
+      </tr>
+      <tr>
+        <td>2</td>
+        <td>Rachel Wilda</td>
+        <td>Ilmu Politik</td>
+        <td>Bandung</td>
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>Axel Winora</td>
+        <td>Kehutanan</td>
+        <td>Cirebon</td>
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>Queen Thinda</td>
+        <td>Kedokteran Gigi</td>
+        <td>Padang</td>
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Lucas Theo</td>
+        <td>Sistem Informasi</td>
+        <td>Jakarta</td>
+      </tr>
+    </table>
+
+    <br />
+    <p>&nbsp; : sama dengan</p>
+    <p>&copy; : copyright</p>
+    <p>&lt; : kurang dari</p>
+    <p>&gt; : lebih dari</p>
+    <p>&amp; : and/dan</p>
+    <p>&quot; : petik dua</p>
+    <p>&apos; : petik satu</p>
+
+    <br />
+    <hr />
+    <br />
+
+    <img src="html-img.jpeg" alt="" />
+
+    <br />
+    <hr />
+    <br />
+
+    <h2>2H<sub>2</sub> + O<sub>2</sub> = 2 H<sub>2</sub>0</h2>
+
+    <!-- <p>Tag ini bersifat komentar</p> -->
+  </body>
+</html>

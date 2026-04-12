@@ -1,0 +1,455 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran Mahasiswa Baru 2026</title>
+  </head>
+  <style>
+    :root {
+      --primary: rgb(126, 0, 126);
+      --secondary: rgb(236, 61, 236);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+    }
+
+    .scroll-a {
+      position: fixed;
+      right: 3%;
+      bottom: 5%;
+      background: white;
+      border: 1.5px solid var(--primary);
+      width: 80px;
+      border-radius: 100%;
+      height: 80px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .scroll-a img {
+      width: 40px;
+      animation: rotate-amikom 10s infinite linear;
+    }
+
+    .scroll-a:hover {
+      background: linear-gradient(var(--secondary), var(--primary));
+    }
+
+    .scroll-a:hover img {
+      filter: brightness(0) invert(1);
+    }
+
+    @keyframes rotate-amikom {
+      0% {
+        transform: rotate(0deg);
+      }
+
+      100% {
+        transform: rotate(360deg);
+      }
+    }
+
+    body {
+      padding: 5rem 20%;
+    }
+
+    .title-web {
+      text-align: center;
+      font-size: 2.4rem;
+    }
+    .self {
+      background-color: var(--primary);
+      color: #fff;
+      padding: 0.5rem 1rem;
+      font-size: 1.3rem;
+      font-weight: 500;
+    }
+
+    .text-span {
+      background: linear-gradient(var(--secondary), var(--primary));
+      background-clip: text;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+    }
+
+    .container {
+      width: 100%;
+      padding: 3rem;
+      border: 1px solid rgba(126, 0, 126, 0.3);
+      animation: shadow-box 10s infinite linear;
+      margin: 2rem 0;
+    }
+
+    @keyframes shadow-box {
+      0% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+      10% {
+        box-shadow: none;
+      }
+      20% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+      30% {
+        box-shadow: none;
+      }
+      40% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+      50% {
+        box-shadow: none;
+      }
+      60% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+      70% {
+        box-shadow: none;
+      }
+      80% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+      90% {
+        box-shadow: none;
+      }
+      100% {
+        box-shadow: 0 3px 15px rgba(126, 0, 126, 0.6);
+      }
+    }
+
+    .container .verikasi {
+      margin: 2rem 0;
+    }
+
+    .row-pas-foto {
+      display: flex;
+      margin: 2rem 0;
+    }
+
+    .row-pas-foto .cover {
+      width: calc(100% - 140px);
+    }
+
+    .row-pas-foto .profile {
+      width: 140px;
+      object-fit: cover;
+      height: 160px;
+    }
+
+    .container .row-table {
+      display: grid;
+      grid-template-columns: repeat(3, 1);
+      gap: 2rem;
+    }
+
+    .container .row-table .col-table {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2rem;
+    }
+
+    .group {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .group label {
+      display: block;
+      margin-bottom: 0.3rem;
+    }
+
+    .group .radio-i {
+      display: flex;
+      align-items: center;
+      gap: 0.1rem;
+    }
+
+    input {
+      display: inline-block;
+      border: 1.5px solid #000;
+      padding: 0.7rem 0.5rem;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    input[type="file"] {
+      font-size: 0.7rem;
+    }
+
+    input:focus {
+      border: 1.5px solid var(--primary);
+    }
+
+    select {
+      display: inline-block;
+      border: 1.5px solid #000;
+      padding: 0.7rem 0.5rem;
+      font-size: 1rem;
+      outline: none;
+    }
+
+    select:focus {
+      border: 1.5px solid var(--primary);
+    }
+
+    textarea {
+      display: inline-block;
+      border: 1.5px solid #000;
+      padding: 0.7rem 0.5rem;
+      font-size: 1rem;
+      outline: none;
+      height: 100px;
+      resize: none;
+    }
+
+    textarea:focus {
+      border: 1.5px solid var(--primary);
+    }
+
+    .button-form {
+      display: flex;
+      justify-content: end;
+      gap: 1rem;
+    }
+
+    .button-form .btn-submit {
+      display: inline-block;
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      color: #fff;
+      outline: none;
+      cursor: pointer;
+      border: none;
+      background: linear-gradient(var(--secondary), var(--primary));
+    }
+
+    .button-form .btn-reset {
+      display: inline-block;
+      padding: 0.5rem 1.2rem;
+      font-size: 1rem;
+      color: #fff;
+      outline: none;
+      cursor: pointer;
+      border: none;
+      background: rgb(207, 13, 13);
+    }
+
+    .button-form .btn-reset:hover {
+      background: rgb(160, 6, 6);
+    }
+  </style>
+  <body>
+    <div class="scroll-a">
+      <img src="./amikom-i.png" alt="" />
+    </div>
+    <h1 class="title-web">
+      Formulir <span class="text-span">Pendaftaran Mahasiswa</span> Baru Tahun
+      2026 - Universitas
+      <span class="text-span">Amikom Purwokerto</span>
+    </h1>
+    <form class="container">
+      <p class="self">Data Diri Mahasiswa</p>
+      <div class="row-pas-foto">
+        <img class="cover" src="./amikom_cover.jpg" alt="" />
+        <img class="profile" src="./pas-foto.jpg" alt="" />
+      </div>
+      <div class="row-table">
+        <div class="col-table">
+          <div class="group">
+            <label for="nama">Nama</label>
+            <input
+              type="text"
+              id="nama"
+              placeholder="Masukkan nama Anda"
+              name="nama"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="nik">NIK</label>
+            <input
+              type="number"
+              id="nik"
+              placeholder="Masukkan NIK Anda"
+              name="nik"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="email">Email</label>
+            <input
+              type="email"
+              id="email"
+              placeholder="Masukkan email Anda"
+              name="email"
+              required
+            />
+          </div>
+        </div>
+        <div class="col-table">
+          <div class="group">
+            <label for="tempat_lahir">Tempat Lahir</label>
+            <input
+              type="text"
+              id="tempat_lahir"
+              placeholder="Masukkan tempat lahir Anda"
+              name="tempat_lahir"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="tanggal_lahir">Tanggal Lahir</label>
+            <input
+              type="date"
+              id="tanggal_lahir"
+              name="tanggal_lahir"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="jenis_kelamin">Jenis Kelamin</label>
+            <div
+              class="r-radio"
+              style="display: flex; flex-direction: column; gap: 0.25rem"
+            >
+              <div class="radio-i">
+                <input type="radio" id="jenis_kelamin" name="jenis_kelamin" />
+                <label style="margin-bottom: 0" for="jenis_kelamin"
+                  >Laki-laki</label
+                >
+              </div>
+              <div class="radio-i">
+                <input type="radio" id="jenis_kelamin" name="jenis_kelamin" />
+                <label style="margin-bottom: 0" for="jenis_kelamin"
+                  >Perempuan</label
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-table">
+          <div class="group">
+            <label for="agama">Agama</label>
+            <select name="agama" id="agama">
+              <option value="00">Pilih agama anda</option>
+              <option value="islam">Islam</option>
+              <option value="kristen">Kristen</option>
+              <option value="katholik">Katholik</option>
+              <option value="hindu">Hindu</option>
+              <option value="buddha">Buddha</option>
+              <option value="konghucu">Konghucu</option>
+            </select>
+          </div>
+          <div class="group">
+            <label for="pernikahan">Status Pernikahan</label>
+            <select name="pernikahan" id="agama">
+              <option value="00">Pilih status pernikahan anda</option>
+              <option value="belum_menikah">Belum Menikah</option>
+              <option value="sudah_menikah">Sudah Menikah</option>
+            </select>
+          </div>
+          <div class="group">
+            <label for="kewarganegaraan">Kewarganegaraan</label>
+            <div
+              class="r-radio"
+              style="display: flex; flex-direction: column; gap: 0.25rem"
+            >
+              <div class="radio-i">
+                <input
+                  type="radio"
+                  id="kewarganegaraan"
+                  name="kewarganegaraan"
+                  checked
+                />
+                <label style="margin-bottom: 0" for="kewarganegaraan"
+                  >Warga Kewarganegaraan Indonesia (WNI)</label
+                >
+              </div>
+              <div class="radio-i">
+                <input
+                  type="radio"
+                  id="kewarganegaraan"
+                  name="kewarganegaraan"
+                />
+                <label style="margin-bottom: 0" for="kewarganegaraan"
+                  >Warga Kewarganegaraan Asing (WNA)</label
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col-table">
+          <div class="group">
+            <label for="nama_ayah">Nama Ayah</label>
+            <input
+              type="text"
+              id="nama_ayah"
+              placeholder="Masukkan nama ayah Anda"
+              name="nama_ayah"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="nama_ibu">Nama Ibu</label>
+            <input
+              type="text"
+              id="nama_ibu"
+              placeholder="Masukkan nama ibu Anda"
+              name="nama_ibu"
+              required
+            />
+          </div>
+          <div class="group">
+            <label for="foto_mahasiswa">Unggah Pas Foto</label>
+            <input
+              type="file"
+              id="foto_mahasiswa"
+              name="foto_mahasiswa"
+              required
+            />
+          </div>
+        </div>
+        <div class="col-table-2">
+          <div class="group">
+            <label for="alamat">alamat</label>
+            <textarea
+              name="alamat"
+              id="alamat"
+              placeholder="Masukkan alamat Anda"
+            ></textarea>
+          </div>
+        </div>
+      </div>
+      <div class="verikasi">
+        <div
+          class="r-checkbox"
+          style="display: flex; flex-direction: column; gap: 0.25rem"
+        >
+          <div class="radio-i">
+            <input type="checkbox" id="persetujuan" name="persetujuan" />
+            <label style="margin-bottom: 0" for="persetujuan"
+              >Saya telah membaca dan menyetujui peraturan yang harus
+              diikuti</label
+            >
+          </div>
+          <div class="radio-i">
+            <input type="checkbox" id="send_email" name="send_email" />
+            <label style="margin-bottom: 0" for="send_email"
+              >Isian Pendaftaran dikirimkan ke email Anda</label
+            >
+          </div>
+        </div>
+      </div>
+      <div class="button-form">
+        <button type="submit" class="btn-submit">Ajukan Pendaftaran</button>
+        <button type="reset" class="btn-reset">Reset Formulir</button>
+      </div>
+    </form>
+  </body>
+</html>

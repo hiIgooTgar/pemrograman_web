@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Praktikum 4 - Javascript</title>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="content-main">
+        <h1>Praktikum 4 - Javascript</h1>
+        <select id="choice_nim" onchange="myChoice()">
+          <option value="0">Pilih NIM Mahasiswa</option>
+          <option value="24SA11A159">24SA11A159</option>
+          <option value="24SA11A033">24SA11A033</option>
+          <option value="24SA11A161">24SA11A161</option>
+          <option value="24SA11A218">24SA11A218</option>
+        </select>
+
+        <div id="result" style="display: none">
+          <!-- <div class="result"> -->
+          <p id="nama_mahasiswa">Nama :</p>
+          <p id="prodi">Prodi :</p>
+
+          <div id="input-nilai" style="margin-bottom: 20px">
+            <h3>Input Nilai Mahasiswa</h3>
+            <div class="grid-input">
+              <div class="input-con">
+                <label>Pendidikan Pancasila (NA): </label>
+                <input
+                  type="number"
+                  id="input_na1"
+                  min="0"
+                  max="4"
+                  value="0"
+                  oninput="calculateRealtime()"
+                />
+              </div>
+
+              <div class="input-con">
+                <label>Pendidikan Agama (NA): </label>
+                <input
+                  type="number"
+                  id="input_na2"
+                  min="0"
+                  max="4"
+                  value="0"
+                  oninput="calculateRealtime()"
+                />
+              </div>
+
+              <div class="input-con">
+                <label>Algoritma (NA): </label>
+                <input
+                  type="number"
+                  id="input_na3"
+                  min="0"
+                  max="4"
+                  value="0"
+                  oninput="calculateRealtime()"
+                />
+              </div>
+            </div>
+          </div>
+
+          <table id="tdata" border="1">
+            <tr>
+              <th>Kode MK</th>
+              <th>Nama MK</th>
+              <th>SKS</th>
+              <th>NH</th>
+              <th>NA</th>
+              <th>TN</th>
+            </tr>
+            <tr>
+              <td>TI001</td>
+              <td>Pendidikan Pancasila</td>
+              <td id="sks1">2</td>
+              <td id="nh1">A</td>
+              <td id="na1">4</td>
+              <td id="tn1">8</td>
+            </tr>
+            <tr>
+              <td>TI002</td>
+              <td>Pendidikan Agama</td>
+              <td id="sks2">3</td>
+              <td id="nh2">A</td>
+              <td id="na2">4</td>
+              <td id="tn2">8</td>
+            </tr>
+            <tr>
+              <td>TI003</td>
+              <td>Algoritma</td>
+              <td id="sks3">3</td>
+              <td id="nh3">A</td>
+              <td id="na3">4</td>
+              <td id="tn3">8</td>
+            </tr>
+            <tr>
+              <td colspan="2">Total</td>
+              <td id="total_sks">8</td>
+              <td colspan="2">&nbsp;</td>
+              <td id="total_tn">12</td>
+            </tr>
+            <tr>
+              <td colspan="6">
+                <span id="ipk">IPK : 3.5</span><br />
+                <span id="predikat">Predikat : Sangat Memuaskan</span>
+              </td>
+            </tr>
+          </table>
+        </div>
+      </div>
+    </div>
+  </body>
+  <script src="./assets/js/main.js"></script>
+</html>

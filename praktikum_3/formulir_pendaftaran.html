@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Formulir Pendaftaran Mahasiswa Baru 2026</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="content">
+        <div class="logo">
+          <img src="./assets/images/logo-nav.png" alt="" />
+        </div>
+        <div class="nav-list">
+          <a href="">Beranda</a>
+          <a href="">Formulir Pendaftaran</a>
+          <a href="">Informasi Pendukung</a>
+          <a href="">FAQ</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="scroll-a">
+      <img src="./assets/images/amikom-i.png" alt="" />
+    </div>
+    <div class="container-body">
+      <h1 class="title-web">
+        Formulir <span class="text-span">Pendaftaran Mahasiswa</span> Baru Tahun
+        2026 - Universitas
+        <span class="text-span">Amikom Purwokerto</span>
+      </h1>
+      <form class="container">
+        <p class="self">Data Diri Mahasiswa</p>
+        <div class="row-pas-foto">
+          <img class="cover" src="./assets/images/amikom_cover.jpg" alt="" />
+          <img class="profile" src="./assets/images/pas-foto.jpg" alt="" />
+        </div>
+        <div class="row-table">
+          <div class="col-table">
+            <div class="group">
+              <label for="nama">Nama</label>
+              <input
+                type="text"
+                id="nama"
+                placeholder="Masukkan nama Anda"
+                name="nama"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="nik">NIK</label>
+              <input
+                type="number"
+                id="nik"
+                placeholder="Masukkan NIK Anda"
+                name="nik"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                placeholder="Masukkan email Anda"
+                name="email"
+                autocomplete="off"
+                required
+              />
+            </div>
+          </div>
+          <div class="col-table">
+            <div class="group">
+              <label for="tempat_lahir">Tempat Lahir</label>
+              <input
+                type="text"
+                id="tempat_lahir"
+                placeholder="Masukkan tempat lahir Anda"
+                name="tempat_lahir"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="tanggal_lahir">Tanggal Lahir</label>
+              <input
+                type="date"
+                id="tanggal_lahir"
+                name="tanggal_lahir"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="jenis_kelamin">Jenis Kelamin</label>
+              <div
+                class="r-radio"
+                style="display: flex; flex-direction: column; gap: 0.25rem"
+              >
+                <div class="radio-i">
+                  <input type="radio" id="jenis_kelamin" name="jenis_kelamin" />
+                  <label style="margin-bottom: 0" for="jenis_kelamin"
+                    >Laki-laki</label
+                  >
+                </div>
+                <div class="radio-i">
+                  <input type="radio" id="jenis_kelamin" name="jenis_kelamin" />
+                  <label style="margin-bottom: 0" for="jenis_kelamin"
+                    >Perempuan</label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-table">
+            <div class="group">
+              <label for="agama">Agama</label>
+              <select name="agama" id="agama">
+                <option value="00">Pilih agama anda</option>
+                <option value="islam">Islam</option>
+                <option value="kristen">Kristen</option>
+                <option value="katholik">Katholik</option>
+                <option value="hindu">Hindu</option>
+                <option value="buddha">Buddha</option>
+                <option value="konghucu">Konghucu</option>
+              </select>
+            </div>
+            <div class="group">
+              <label for="pernikahan">Status Pernikahan</label>
+              <select name="pernikahan" id="agama">
+                <option value="00">Pilih status pernikahan anda</option>
+                <option value="belum_menikah">Belum Menikah</option>
+                <option value="sudah_menikah">Sudah Menikah</option>
+              </select>
+            </div>
+            <div class="group">
+              <label for="kewarganegaraan">Kewarganegaraan</label>
+              <div
+                class="r-radio"
+                style="display: flex; flex-direction: column; gap: 0.25rem"
+              >
+                <div class="radio-i">
+                  <input
+                    type="radio"
+                    id="kewarganegaraan"
+                    name="kewarganegaraan"
+                    checked
+                  />
+                  <label style="margin-bottom: 0" for="kewarganegaraan"
+                    >Warga Kewarganegaraan Indonesia (WNI)</label
+                  >
+                </div>
+                <div class="radio-i">
+                  <input
+                    type="radio"
+                    id="kewarganegaraan"
+                    name="kewarganegaraan"
+                  />
+                  <label style="margin-bottom: 0" for="kewarganegaraan"
+                    >Warga Kewarganegaraan Asing (WNA)</label
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-table">
+            <div class="group">
+              <label for="nama_ayah">Nama Ayah</label>
+              <input
+                type="text"
+                id="nama_ayah"
+                placeholder="Masukkan nama ayah Anda"
+                name="nama_ayah"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="nama_ibu">Nama Ibu</label>
+              <input
+                type="text"
+                id="nama_ibu"
+                placeholder="Masukkan nama ibu Anda"
+                name="nama_ibu"
+                required
+              />
+            </div>
+            <div class="group">
+              <label for="foto_mahasiswa">Unggah Pas Foto</label>
+              <input
+                type="file"
+                id="foto_mahasiswa"
+                name="foto_mahasiswa"
+                required
+              />
+            </div>
+          </div>
+          <div class="col-table-2">
+            <div class="group">
+              <label for="alamat">alamat</label>
+              <textarea
+                name="alamat"
+                id="alamat"
+                placeholder="Masukkan alamat Anda"
+              ></textarea>
+            </div>
+          </div>
+        </div>
+        <div class="verikasi">
+          <div
+            class="r-checkbox"
+            style="display: flex; flex-direction: column; gap: 0.25rem"
+          >
+            <div class="radio-i">
+              <input type="checkbox" id="persetujuan" name="persetujuan" />
+              <label style="margin-bottom: 0" for="persetujuan"
+                >Saya telah membaca dan menyetujui peraturan yang harus
+                diikuti</label
+              >
+            </div>
+            <div class="radio-i">
+              <input type="checkbox" id="send_email" name="send_email" />
+              <label style="margin-bottom: 0" for="send_email"
+                >Isian Pendaftaran dikirimkan ke email Anda</label
+              >
+            </div>
+          </div>
+        </div>
+        <div class="button-form">
+          <button type="submit" class="btn-submit">Ajukan Pendaftaran</button>
+          <button type="reset" class="btn-reset">Reset Formulir</button>
+        </div>
+      </form>
+    </div>
+
+    <footer>
+      <p>&copy; <span id="year"></span> Created By Igo Tegar Prambudhy</p>
+    </footer>
+  </body>
+
+  <script>
+    document.getElementById("year").innerHTML = new Date().getFullYear();
+  </script>
+</html>
